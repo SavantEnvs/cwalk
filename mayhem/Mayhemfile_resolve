@@ -1,0 +1,11 @@
+project: savantenvs/cwalk
+target: resolve
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/resolve/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_resolve
+    libfuzzer: true
+    timeout: 5

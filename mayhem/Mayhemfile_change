@@ -1,0 +1,11 @@
+project: savantenvs/cwalk
+target: change
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/change/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_change
+    libfuzzer: true
+    timeout: 5
